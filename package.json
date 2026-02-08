@@ -1,0 +1,7 @@
+{
+  "name": "accx-kiosk",
+  "version": "0.0.0",
+  "private": true,
+  "description": "AccX Clocking Kiosk — an offline-first tablet kiosk for employee time tracking and fire safety headcounts.",
+  "packageManager": "bun@1.3.8"
+}

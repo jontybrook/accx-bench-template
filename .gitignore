@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.output/
+.next/
+.nuxt/
+.svelte-kit/
+.vinxi/
+.wrangler/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.idea/
+*.swp
+*.swo
+*~
+
+# Bun
+bun.lock
+
+# Debug
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Caches
+.cache/
+.turbo/
+.parcel-cache/
+
+# Local only
+.harness/files/
+.harness/.initialized
+.harness/harness.local.zip
